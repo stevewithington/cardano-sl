@@ -42,7 +42,7 @@
     "sinon": "^3.2.1",
     "text-encoding": "^0.6.4",
     "webpack": "3.5.5",
-    "webpack-dev-server": "2.7.1",
+    "webpack-dev-server": "5.2.4",
     "xhr2": "^0.1.4"
   },
   "//": "NOTE: if you will be bumping bip39 to >=2.2.0 be aware of https://issues.serokell.io/issue/VD-95 . In this case you will have to modify how we validate paperVendMnemonics. Affected endpoints: isValidMnemonic, redeemAdaPaperVend",
